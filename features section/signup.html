@@ -9,11 +9,54 @@
       href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="sign-up.css" />
+    <!-- <link rel="stylesheet" href="sign-up.css" /> -->
     <link rel="stylesheet" href="Login.css">
+    <link rel="stylesheet" href="blog.css">
     <title>MediAlert</title>
   </head>
   <body>
+
+
+
+     <!-- NAVBAR -->
+    <!-------------------------- NAVBAR---------------------- -->
+
+    <nav class="navbar">
+      <div class="nav-logo">
+        <div class="logo-icon">
+          <span>
+            <a href="home.html">
+              <img src="assests/logo-icon.png" alt="" width="30px" /></a
+          ></span>
+          <h4>MediAlert</h4>
+        </div>
+      </div>
+
+      <div class="nav-links">
+        <ul class="nav-links" id="nav-links">
+          <li><a href="home.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="feature.html">Features</a></li>
+          <li><a href="FAQs.html">FAQs</a></li>
+          <li><a href="blog.html">Blogs</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+
+      <!-- The Hamburger Icon -->
+      <div class="hamburger" id="hamburger">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </div>
+
+      <div class="auth">
+        <a href="login.html" class="login">Log in</a>
+       <a href="signup.html"> <button class="btn">Sign Up</button></a>
+      </div>
+    </nav>
+
+    <!-- --------------------END OF NAVBAR-------------- -->
     <!-------------------------- Sign-up Section -------------------------- -->
     <div class="registration-container">
       <!-- Left Section: The Form -->
@@ -78,12 +121,12 @@
       </section>
 
       <!-- Right Section: The Illustration -->
-      <section class="image-section">
+      <!-- <section class="image-section">
         <img
           src="signup assests/Onboarding image 1.png"
           alt="Hospital ambulance illustration"
           width="500px"
-        />
+        /> -->
       </section>
     </div>
     <!--  --------------------- login Section------------------------ -->
@@ -159,15 +202,103 @@
           <button type="submit" class="btn-primary">Sign Up</button>
            <p class="login-2">Already has an account? <a href="#">Log In</a></p>
            <!------------------------------- image------------------------------- -->
-<section class="image-section">
+<!-- <section class="image-section">
         <img
           src=" signup assests/Onboarding image 1.png"
           alt="Hospital ambulance illustration"
           width="500px"
-        />
+        /> -->
       
       </section>
 </section>
+
+
+
+ <!-- ----------------FOOTER SECTIONS----------------------- -->
+    <section class="footer">
+      <div class="hero-commet">
+        <div class="icon">
+          <img src="home assests/logo-icon.png" alt="logo" />
+          <h2>MediAlert</h2>
+        </div>
+        <h5>
+          MediAlert enables hospitals to receive, assess, and respond to
+          emergency cases in real time.
+        </h5>
+      </div>
+
+      <div class="links">
+        <div class="first">
+          <h4>Products</h4>
+          <ul>
+            <li>Features</li>
+            <li>Pricing</li>
+            <li>Testimonials</li>
+            <li>Reviews</li>
+            <li>Updates</li>
+          </ul>
+        </div>
+        <!-- ..................... -->
+        <div class="second">
+          <h4>Company</h4>
+          <ul>
+            <li>About</li>
+            <li>Contact Us</li>
+            <li>Career</li>
+            <li>Blog</li>
+          </ul>
+        </div>
+        <!-- ......................... -->
+        <div class="third">
+          <h4>Support</h4>
+          <ul>
+            <li>Get Started</li>
+            <li>Help Center</li>
+            <li>Server Status</li>
+            <li>Report a bug</li>
+            <li>Chat Services</li>
+          </ul>
+        </div>
+        <!-- ......................... -->
+        <div class="fourth">
+          <h4>Privacy Policy</h4>
+          <ul>
+            <li>Copyright</li>
+            <li>Terms of Service</li>
+          </ul>
+        </div>
+        <!-- ......................... -->
+        <!-- ......................... -->
+        <div class="fourth">
+          <h4>Subscribe to our newsletter</h4>
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipiscing elit aliquam
+            mauris sed ma
+          </p>
+          <input type="text" placeholder="Enter Your Email" />
+          <div><button>Subscribe</button></div>
+        </div>
+        <!-- ......................... -->
+      </div>
+
+      <!-- footnotes -->
+      <div class="footnotes">
+        <div class="text">
+          <p>Copyright © 2026 MediAlert | All Rights Reserved</p>
+        </div>
+        <div class="links-social">
+          <ul>
+            <li><img src="assets/Facebook.png" alt="" width="10px" /></li>
+            <li><img src="assets/Twitter.png" alt="" width="15px" /></li>
+            <li><img src="assets/Instagram.png" alt="" width="15px" /></li>
+            <li><img src="assets/LinkedIn.png" alt="" width="15px" /></li>
+            <li>
+              <img src="assets/YouTube.png" alt="" width="15px" width="10px" />
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
 
 
 
@@ -175,7 +306,207 @@
 
        
 
+<style>
+  /* Container Layout */
+.registration-container, .registration-container-2 {
+    display: flex;
+    max-width: 1000px;
+    margin: 50px auto;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding: 20px;
+}
 
+.form-section, .form-section-2 {
+    flex: 1;
+    padding-right: 40px;
+}
+
+/* Header & Icon */
+.icon-section {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+.icon-section h3 {
+    color: #002d62;
+    margin: 0;
+}
+
+.heading-text {
+    font-size: 2rem;
+    color: #002d62;
+    margin-bottom: 5px;
+}
+
+.subtitle {
+    color: #666;
+    margin-bottom: 25px;
+}
+
+/* Input Group Spacing */
+.input-group {
+    margin-bottom: 18px;
+    position: relative;
+}
+
+.input-group label {
+    font-weight: 600;
+    font-size: 0.9rem;
+    color: #333;
+    display: block;
+    margin-bottom: 8px;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    font-size: 1rem;
+    box-sizing: border-box; /* Ensures padding doesn't break width */
+}
+
+.input-group input:focus {
+    outline: none;
+    border-color: #002d62;
+    box-shadow: 0 0 0 3px rgba(0, 45, 98, 0.1);
+}
+
+/* Phone Input Special Handling */
+.phone-input {
+    display: flex;
+    align-items: center;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    background: white;
+}
+
+.country-code {
+    padding: 0 12px;
+    color: #666;
+    border-right: 1px solid #d1d5db;
+}
+
+.phone-input input {
+    border: none;
+}
+
+/* Flex Row for Grid Items (Ambulance/Beds) */
+.map-pin-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+/* Upload Section */
+.upload-container {
+    border: 2px dashed #d1d5db;
+    border-radius: 8px;
+    padding: 20px;
+    text-align: center;
+    cursor: pointer;
+    background: #f9fafb;
+    margin: 15px 0;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.upload-container:hover {
+    border-color: #002d62;
+    background: #f0f7ff;
+}
+
+.upload-container .text h3 {
+    font-size: 1rem;
+    margin: 0;
+    color: #002d62;
+}
+
+.upload-container .text p {
+    font-size: 0.8rem;
+    color: #666;
+    margin: 4px 0 0;
+}
+
+/* Primary Button (Pill Shape) */
+.btn-primary {
+    width: 100%;
+    background-color: #002d62;
+    color: white;
+    padding: 14px;
+    border: none;
+    border-radius: 30px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 15px;
+    transition: opacity 0.2s;
+}
+
+.btn-primary:hover {
+    opacity: 0.9;
+}
+
+/* Links & Footer Text */
+.login, .login-2, .terms {
+    font-size: 0.85rem;
+    text-align: center;
+    margin-top: 15px;
+    color: #555;
+
+}
+
+.login a, .terms a {
+    color: #002d62;
+    text-decoration: none;
+    font-weight: 600;
+}
+ /* 1. Center the button and control its width */
+.btn-primary {
+    display: block;          /* Allows margin auto to work */
+    width: 250px;           /* Fixed width so it's not too wide */
+    max-width: 100%;        /* Responsive check for small screens */
+    margin: 30px auto;      /* Centered horizontally with space above/below */
+    
+    background-color: #002d62;
+    color: white;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 50px;    /* Makes it a sleek pill shape */
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.btn-primary:hover {
+    background-color: #001a3a;
+}
+
+/* 2. Ensure the form text (Login/Terms) is also centered */
+.login, .login-2, .terms {
+    text-align: center;
+    width: 100%;
+    margin-top: 15px;
+}
+
+/* 3. Fix for the section spacing */
+.form-section, .form-section-2 {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start; /* Keeps labels/inputs left-aligned */
+}
+
+#signup-form {
+    width: 100%;
+    max-width: 450px; /* Constrains the entire form so it's not too wide */
+}
+
+
+</style>
       
 
 
